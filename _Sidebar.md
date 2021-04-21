@@ -2,8 +2,6 @@
 
 # Project Tech
 
-* [Writing a job story](url)
-
 # Frontend
 
 # Backend
