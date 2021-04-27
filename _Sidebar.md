@@ -2,6 +2,8 @@
 
 # Project Tech
 * [Job Stories](https://github.com/Falicer/Project_Tech_2021/wiki/Job-Stories)
+* [Requirement List](https://github.com/Falicer/Project_Tech_2021/wiki/Requirement-List)
+
 # Frontend
 
 # Backend
