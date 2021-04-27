@@ -1,7 +1,7 @@
 #  [Home](https://github.com/Falicer/Project_Tech_2021)
 
 # Project Tech
-
+* [Job Stories](https://github.com/Falicer/Project_Tech_2021/wiki/Job-Stories)
 # Frontend
 
 # Backend
