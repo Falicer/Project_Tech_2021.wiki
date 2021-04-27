@@ -11,3 +11,4 @@
 
 # Research
 * [Progressive Enhancement](https://github.com/Falicer/Blok_Tech/wiki/Progressive-Enhancement)
+* [Extensions](https://github.com/Falicer/Project_Tech_2021/wiki/Extensions)
