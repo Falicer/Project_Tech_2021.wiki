@@ -10,5 +10,5 @@
 * [Week 1 Assignment issue](https://github.com/cmda-bt/be-course-20-21/issues/162)
 
 # Research
-* [Progressive Enhancement](https://github.com/Falicer/Blok_Tech/wiki/Progressive-Enhancement)
+* [Progressive Enhancement](https://github.com/Falicer/Project_Tech_2021/wiki/Progressive-Enhancement)
 * [Extensions](https://github.com/Falicer/Project_Tech_2021/wiki/Extensions)
