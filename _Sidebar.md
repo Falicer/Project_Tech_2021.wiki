@@ -8,6 +8,7 @@
 # Frontend
 * [Closure](https://github.com/Falicer/Project_Tech_2021/wiki/Closure)
 * [Hoisting](https://github.com/Falicer/Project_Tech_2021/wiki/Hoisting)
+* [Scope](https://github.com/Falicer/Project_Tech_2021/wiki/Scope)
 
 # Backend
 * [Week 1 Assignment issue](https://github.com/cmda-bt/be-course-20-21/issues/162)
