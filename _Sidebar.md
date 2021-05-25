@@ -6,10 +6,16 @@
 * [Wireframes](https://github.com/Falicer/Project_Tech_2021/wiki/Wireframes)
 
 # Frontend
+* [Closure](https://github.com/Falicer/Project_Tech_2021/wiki/Closure)
+* [Hoisting](https://github.com/Falicer/Project_Tech_2021/wiki/Hoisting)
 
 # Backend
 * [Week 1 Assignment issue](https://github.com/cmda-bt/be-course-20-21/issues/162)
 
 # Research
-* [Progressive Enhancement](https://github.com/Falicer/Project_Tech_2021/wiki/Progressive-Enhancement)
+* [Code Editors](https://github.com/Falicer/Project_Tech_2021/wiki/Code-Editors)
+* [Code Standards](https://github.com/Falicer/Project_Tech_2021/wiki/Code-Standards)
 * [Extensions](https://github.com/Falicer/Project_Tech_2021/wiki/Extensions)
+* [Linting](https://github.com/Falicer/Project_Tech_2021/wiki/Linting)
+* [Progressive Enhancement](https://github.com/Falicer/Project_Tech_2021/wiki/Progressive-Enhancement)
+* [Template Engines](https://github.com/Falicer/Project_Tech_2021/wiki/Template-Engines)
