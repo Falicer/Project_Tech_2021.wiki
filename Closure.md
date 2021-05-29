@@ -7,18 +7,18 @@ Closure means that an inner function always has access to the vars and parameter
 If we apply the method of [Hoisting](https://github.com/Falicer/Project_Tech_2021/wiki/Hoisting) into functions, where we declare first we can use the variables declared in that function within the function in that function. Sounds confusing but once it snaps in your head, you will remember it.  
 
 An Example of Closure:  
+```
+function OuterFunction() {  
 
->function OuterFunction() {  
->
->    var outerVariable = 1;  
->
->    function InnerFunction() {  
->        alert(outerVariable);  
->    }  
->
->    InnerFunction();  
-> }
+    var outerVariable = 1;  
 
+    function InnerFunction() {  
+        alert(outerVariable);  
+    }  
+
+    InnerFunction();  
+ }
+```
 So what Closure does, it makes it possible for InnerFunction() to acces outerVariable and make use of it. following this example you would get an alert saying "1".  
 InnerFunction being able to use variables declared in OuterFunction is called Closure.  
 
