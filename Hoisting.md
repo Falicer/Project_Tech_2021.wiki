@@ -10,13 +10,13 @@ The following is the JavaScript lifecycle and indicative of the sequence in whic
 As this image kinda shows, Hoisting is the action of declaring variables on the top of your code file, initializing the variables and then using these variables to manipulate the content of it.
 
 A small example with a function to showcase good hoisting:
+```
+hoisted(); // This function has been hoisted.  
 
->hoisted(); // This function has been hoisted.  
->
->function hoisted() {  
->    console.log('This function has been hoisted');  
->}
-
+function hoisted() {  
+    console.log('This function has been hoisted');  
+}
+```
 This will result the function putting out a console log with "This function has been hoisted".  
 
 ## Summary
